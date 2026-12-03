@@ -638,6 +638,7 @@ text
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0621-task-scheduler](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [1046-last-stone-weight](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/1046-last-stone-weight) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
@@ -739,6 +740,7 @@ text
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -759,6 +761,7 @@ text
 | [0226-invert-binary-tree](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0994-rotting-oranges) |
@@ -1067,6 +1070,7 @@ text
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [3310-remove-methods-from-project](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/3310-remove-methods-from-project) |
 ## Topological Sort
 |  |
@@ -1143,4 +1147,12 @@ text
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0023-merge-k-sorted-lists) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
