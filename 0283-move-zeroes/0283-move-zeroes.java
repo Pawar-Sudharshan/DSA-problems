@@ -6,13 +6,15 @@ class Solution {
     }
 
     public void moveZeroes(int[] nums) {
-        int n = nums.length;
-        int p1 = 0;          
-        for (int p2 = 0; p2 < n; p2++) {
-            if (nums[p2] != 0) {
-                swap(nums, p1, p2);
-                p1++;
+        int insert = 0;
+        for (int i = 0; i < nums.length; i++) {
+            if (nums[i] != 0) {
+                int temp = nums[insert];
+                nums[insert] = nums[i];
+                nums[i] = temp;
+                insert++;
             }
         }
+    
     }
 }
