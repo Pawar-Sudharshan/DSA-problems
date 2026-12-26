@@ -557,6 +557,7 @@ text
 | [0202-happy-number](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0371-sum-of-two-integers) |
 | [0537-complex-number-multiplication](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0537-complex-number-multiplication) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -1166,4 +1167,8 @@ text
 | ------- |
 | [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/1514-path-with-maximum-probability) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
