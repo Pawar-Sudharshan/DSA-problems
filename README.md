@@ -1085,6 +1085,7 @@ text
 | [0207-course-schedule](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/1514-path-with-maximum-probability) |
+| [1791-find-center-of-star-graph](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/Pawar-Sudharshan/DSA-problems/tree/master/3310-remove-methods-from-project) |
 ## Topological Sort
 |  |
